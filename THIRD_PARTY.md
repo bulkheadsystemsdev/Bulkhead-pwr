@@ -38,7 +38,7 @@ The code is Bulkhead's own C++, written from or checked against these projects:
 
 ## Used to find out how something works, with no code taken
 
-- **Renogy inverters** (experimental): the register numbers and scales are the ones that
+- **Renogy inverters** (experimental, only in versions up to 0.19.2; left out from 0.20.0): the register numbers and scales are the ones that
   [renogy-bt](https://github.com/cyrils/renogy-bt) by cyrils reads. That project is under GPL-3.0. None of its code is copied.
 - **Junctek shunts, BM6 and BM2 battery monitors** (experimental): message layouts worked out and published by owners.
 - **JBD batteries, SRNE and Votronic:** message layouts published by the makers or by owners.
