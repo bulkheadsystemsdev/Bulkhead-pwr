@@ -1,4 +1,4 @@
-The licences of the open source parts inside the Bulkhead-Pwr installer and firmware. THIRD_PARTY.md says what each is for.
+The licences of the open source parts inside the Bulkhead-Pwr installer and firmware. THIRD_PARTY.md says what each is for. The C library's licences are in LICENCES-C-library.txt.
 
 
 ==================== ESP-IDF, esptool-js, esp_lvgl_port, esp_lcd_touch, esp_lcd_touch_gt911, mdns, esp_codec_dev, NimBLE, aiobmsble (Apache 2.0) ====================
@@ -1485,3 +1485,103 @@ INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
 DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+==================== Bluetooth equipment projects, board files and dl_fft (MIT) ====================
+
+diesel-heater-ble: Copyright (c) 2024 Spettacolo83
+BrassMonkeyFridgeMonitor: Copyright (c) 2023 Ben Peddell
+Bodega-Bluetooth-LE-HASS: Copyright (c) 2026
+epevermodbus: Copyright (c) 2021 Ross Warren
+bthome-ble: Copyright (c) 2022 Ernst Klamer
+inkbird-ble, mopeka-iot-ble, sensorpush-ble: Copyright (c) 2022 J. Nick Koston
+ruuvitag-ble: Copyright (c) 2022 Aarni Koskela
+tpms_ble: Copyright (c) 2022 Vasilis Koulis
+Guition board files: Copyright (c) 2026 Guition-JC
+dl_fft: Copyright (c) Espressif Systems (Shanghai) CO LTD
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+==================== aiobmsble, govee-ble, renogy-ble (Apache 2.0, text at the top of this file) ====================
+
+aiobmsble: Copyright Patrick Loschmidt
+govee-ble: Copyright 2022 J. Nick Koston
+renogy-ble: Copyright 2025 Mitchell Carlson
+
+Bulkhead's versions are rewritten in C++ and changed.
+
+
+==================== victron-ble (Unlicense) ====================
+
+This is free and unencumbered software released into the public domain.
+
+Anyone is free to copy, modify, publish, use, compile, sell, or
+distribute this software, either in source code form or as a compiled
+binary, for any purpose, commercial or non-commercial, and by any
+means.
+
+In jurisdictions that recognize copyright laws, the author or authors
+of this software dedicate any and all copyright interest in the
+software to the public domain. We make this dedication for the benefit
+of the public at large and to the detriment of our heirs and
+successors. We intend this dedication to be an overt act of
+relinquishment in perpetuity of all present and future rights to this
+software under copyright law.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR
+OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
+OTHER DEALINGS IN THE SOFTWARE.
+
+For more information, please refer to <https://unlicense.org>
+
+
+==================== CMU Pronouncing Dictionary ====================
+
+Copyright (C) 1993-2015 Carnegie Mellon University. All rights reserved.
+
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following
+conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
+   The contents of this file are deemed to be source code.
+
+2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following
+   disclaimer in the documentation and/or other materials provided with the distribution.
+
+This work was supported in part by funding from the Defense Advanced Research Projects Agency, the Office of Naval Research and
+the National Science Foundation of the United States of America, and by member companies of the Carnegie Mellon Sphinx Speech
+Consortium. We acknowledge the contributions of many volunteers to the expansion and improvement of this dictionary.
+
+THIS SOFTWARE IS PROVIDED BY CARNEGIE MELLON UNIVERSITY ``AS IS'' AND ANY EXPRESSED OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL
+CARNEGIE MELLON UNIVERSITY NOR ITS EMPLOYEES BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE
+OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+
+==================== Montserrat and Font Awesome 5 Free (SIL Open Font Licence, text under Inter above) ====================
+
+Copyright 2011 The Montserrat Project Authors (https://github.com/JulietaUla/Montserrat)
+Font Awesome Free 5: Copyright Fonticons, Inc. (https://fontawesome.com)
