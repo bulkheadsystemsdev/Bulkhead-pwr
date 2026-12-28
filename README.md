@@ -3,6 +3,9 @@
 The touchscreen version of the Bulkhead system. It shows and controls van power equipment, with some control of the
 fridge and lights, and limited phone connectivity.
 
+**[Try the online demo](https://bulkheadsystemsdev.github.io/Bulkhead-pwr/demo/)**: the screen, the phone app and example lights in your browser.
+Its open source parts are listed in [demo/THIRD_PARTY.md](demo/THIRD_PARTY.md).
+
 **[Install or update Bulkhead-Pwr](https://bulkheadsystemsdev.github.io/Bulkhead-pwr/)** (version 0.19.0)
 
 You need:
