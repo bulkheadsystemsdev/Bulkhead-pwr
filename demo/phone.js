@@ -24,23 +24,30 @@ function startPhone({ask, battery}) {
   const icon = ask("/icon-192.png").then(r => r.arrayBuffer()).then(b => "data:image/png;base64," + btoa(String.fromCharCode(...new Uint8Array(b))));
   window.PwrPhone = {
     fetch: (path, opt) => /^\//.test(path) ? ask(path, opt) : Promise.reject(new TypeError("Failed to fetch")),
+    save(name, base64) {
+      const a = document.createElement("a");
+      a.href = "data:application/octet-stream;base64," + base64; a.download = name; a.click();
+    },
     async go(path) {
+      if (path.startsWith("/fitout")) return void window.open("../fitout/", "_blank", "noopener");     // the public page, beside this one
       if (path.startsWith("/setup")) return go(2);
       if (path === "/" || path.startsWith("/remote")) return go(1);
-      if (path.startsWith("/api/backup")) {
-        const r = await ask(path), a = document.createElement("a");
-        a.href = URL.createObjectURL(await r.blob()); a.download = "bulkhead-pwr-demo-backup.zip"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 9000);
-      }
     }};
   async function load(i) {
     const f = V[i]; if (f.dataset.on) return; f.dataset.on = 1;
     let h = await (await ask(i === 1 ? "/remote" : "/setup")).text();
     h = h.replace(/<link rel="(manifest|icon|alternate icon|apple-touch-icon)"[^>]*>/g, "").replace('<script src="/btaudio.js"></' + "script>", "")
-      .replaceAll("/icon-192.png", await icon).replace(/location\.href = ("\/[^;]*);/g, "parent.PwrPhone.go($1);");
+      .replaceAll("/icon-192.png", await icon).replace(/location\.href = ("\/[^;]*);/g, "parent.PwrPhone.go($1);")
+      .replace(/location\.href='(\/[^']*)'/g, "parent.PwrPhone.go('$1')");
     const boot = `<style>html{scrollbar-width:none}.wl-own{display:none!important}</style><script>(() => {
       try { localStorage.setItem("vanpi-token", "${TOKEN}"); } catch (e) {}
       Object.defineProperty(navigator, "userAgent", {value: navigator.userAgent + " Android; wv)"});
       window.fetch = (p, o) => parent.PwrPhone.fetch(p, o);
+      window.BulkheadApp = Object.assign(window.BulkheadApp || {}, {saveFile: (n, b) => parent.PwrPhone.save(n, b)});      // the app saves backups
+      window.XMLHttpRequest = class {                  // sends a file (restoring a backup)
+        constructor() { this.upload = {}; this.h = {}; } open(m, p) { this.p = p; } setRequestHeader(k, v) { this.h[k] = v; }
+        send(body) { parent.PwrPhone.fetch(this.p, {method: "POST", headers: this.h, body}).then(async r => { this.status = r.status; this.responseText = await r.text(); this.upload.onload && this.upload.onload(); this.onload(); }, () => this.onerror()); }
+      };
       document.addEventListener("click", e => { const a = e.target.closest && e.target.closest("a[href]"); if (!a) return; const h = a.getAttribute("href"); if (h[0] === "/") { e.preventDefault(); parent.PwrPhone.go(h); } });
     })()</` + "script>";
     f.srcdoc = h.replace(/<head[^>]*>/, m => m + boot);
