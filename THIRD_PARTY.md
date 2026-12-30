@@ -65,3 +65,7 @@ Inter and Montserrat (SIL Open Font Licence 1.1), and Font Awesome 5 Free symbol
 ## The installer page
 
 [esptool-js](https://github.com/espressif/esptool-js) by Espressif (Apache 2.0) and pako (MIT and zlib).
+
+## Bulkhead Fitout
+
+[three.js](https://threejs.org) r128 (MIT) and Inter (SIL Open Font Licence 1.1). Their licences are in [fitout/LICENCES.txt](fitout/LICENCES.txt).
