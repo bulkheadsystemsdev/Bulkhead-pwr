@@ -59,8 +59,8 @@
   screen.addEventListener("contextmenu", e => e.preventDefault());
 
   // ---- lights ----
-  const NAMES = ["Awning lights", "Cabin lights", "LED panel"], ring = $("#ring"), dots = $("#dots"), dx = dots.getContext("2d");
-  const glow = $("#glow"), gx = glow.getContext("2d"), panel = $("#panel"), px = panel.getContext("2d"), Q = 8;    // glow drawn at an eighth size
+  const NAMES = ["Awning lights", "Cabin lights", "LED panel", "Spot lights"], ring = $("#ring"), dots = $("#dots"), dx = dots.getContext("2d");
+  const glow = $("#glow"), gx = glow.getContext("2d"), panel = $("#panel"), px = panel.getContext("2d"), Q = 8, spots = $("#spots"), qx = spots.getContext("2d");    // glow drawn at an eighth size
   const slow = matchMedia("(prefers-reduced-motion: reduce)"), dpr = Math.min(2, devicePixelRatio || 1);
   let P = [[], []], lastLights = 0;
   function place() {      // 180 up the left, along the top and down the right; 90 along the bottom
@@ -89,9 +89,22 @@
     dx.setTransform(dpr, 0, 0, dpr, 0, 0); dx.clearRect(0, 0, w, R.height);
     gx.setTransform(1, 0, 0, 1, 0, 0); gx.clearRect(0, 0, glow.width, glow.height); gx.globalCompositeOperation = "lighter";
     gx.setTransform(1 / Q, 0, 0, 1 / Q, ox / Q, oy / Q);
-    for (let s = 0; s < 3; s++) {
+    for (let s = 0; s < 4; s++) {
       const L = read(s), k = Math.pow(L.bri, 0.6), name = NAMES[s] + (L.n ? "" : " (off)"), cap = $("#cap" + s);
       if (cap.textContent !== name) cap.textContent = name;
+      if (s === 3) {                                 // the spot lights: outputs 1 and 2 have two lamps each
+        const b = spots.getBoundingClientRect(), z = b.width / 336;
+        qx.clearRect(0, 0, 336, 504); qx.textAlign = "center"; qx.textBaseline = "middle"; qx.font = "600 34px system-ui, sans-serif";
+        [0, 0, 1, 1, 2, 3].forEach((o, i) => {
+          const x = 92 + (i & 1) * 152, y = 92 + (i >> 1) * 160, v = o < L.n ? L.c[o] : 0, a = v ? (0.15 + 0.85 * Math.pow((v & 255) / 255, 0.6)) * (0.3 + 0.7 * k) : 0;
+          if (o < 2 && !(i & 1)) { qx.strokeStyle = "#5c7296"; qx.lineWidth = 4; qx.setLineDash([6, 8]); qx.beginPath(); qx.moveTo(x + 58, y); qx.lineTo(x + 94, y); qx.stroke(); qx.setLineDash([]); }
+          qx.fillStyle = "#101a2c"; qx.beginPath(); qx.arc(x, y, 56, 0, 7); qx.fill(); qx.strokeStyle = "#26334d"; qx.lineWidth = 4; qx.stroke();
+          if (v) { qx.fillStyle = `rgba(255,232,196,${a})`; qx.beginPath(); qx.arc(x, y, 46, 0, 7); qx.fill(); }
+          qx.fillStyle = a > 0.45 ? "#0b1a38" : "#9db0cf"; qx.fillText(o + 1, x, y + 2);
+          if (v) { const g = 34; gx.fillStyle = `rgba(255,220,170,${a * 0.16})`; gx.fillRect(b.left + scrollX - ox + x * z - g, b.top + scrollY - oy + y * z - g, g * 2, g * 2); }
+        });
+        continue;
+      }
       if (s === 2) {                                 // the panel
         const b = panel.getBoundingClientRect(), gz = b.width / 16;
         px.clearRect(0, 0, 256, 256);

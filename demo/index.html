@@ -6,7 +6,7 @@
 <title>Bulkhead-Pwr online demo</title>
 <meta name="description" content="Try the Bulkhead-Pwr touchscreen in your browser, with example readings, the phone app and WLED lights.">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="demo.css?v=0.20.0-6420f6e1">
+<link rel="stylesheet" href="demo.css?v=0.23.0-04e2c476">
 </head>
 <body>
 <canvas id="glow" aria-hidden="true"></canvas>
@@ -35,9 +35,14 @@
       <canvas id="panel" width="256" height="256" role="img" aria-label="Example LED panel, 16 by 16 lights"></canvas>
       <figcaption class="cap" id="cap2"></figcaption>
     </figure>
+    <figure>
+      <canvas id="spots" width="336" height="504" role="img" aria-label="Six example spot lights on four outputs"></canvas>
+      <figcaption class="cap" id="cap3"></figcaption>
+    </figure>
     <div id="try">
-      <h2>Light strips and a panel</h2>
+      <h2>Light strips, a panel and spot lights</h2>
       <p>The lights round the screen stand in for WLED lights in a van. Change them on the Lights page, or from the phone, and they follow.</p>
+      <p>One WLED can be several lights. The spot lights are split into four, two of them with a pair of lamps. Press <b>Split</b> on the awning lights to make sections of your own, or <b>Plan</b> to see them on the van.</p>
       <div class="row">
         <button data-page="7">Lights</button>
         <button data-page="1">Van</button>
@@ -60,8 +65,8 @@
   <p>Everything runs in this page. Nothing you do here is sent anywhere, and it starts fresh each time you open it. The readings, sensors and lights are examples. Bluetooth, Wi-Fi, updates and voice control only work on the real screen.</p>
   <p><a href="../">Install Bulkhead-Pwr on a screen</a> <a href="THIRD_PARTY.md">Open source parts</a></p>
 </footer>
-<script src="pwr.js?v=0.20.0-6420f6e1"></script>
-<script src="phone.js?v=0.20.0-6420f6e1"></script>
-<script src="demo.js?v=0.20.0-6420f6e1"></script>
+<script src="pwr.js?v=0.23.0-04e2c476"></script>
+<script src="phone.js?v=0.23.0-04e2c476"></script>
+<script src="demo.js?v=0.23.0-04e2c476"></script>
 </body>
 </html>

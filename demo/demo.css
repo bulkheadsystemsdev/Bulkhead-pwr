@@ -25,6 +25,7 @@ progress { width: 220px; accent-color: var(--sand); }
 #under { display: flex; gap: 28px; align-items: center; justify-content: center; margin-top: 18px; }
 figure { margin: 0; flex: none; }
 #panel { display: block; width: 168px; height: 168px; background: #04070e; border-radius: 10px; box-shadow: 0 0 0 1px #26334d; margin-bottom: 6px; }
+#spots { display: block; width: 112px; height: 168px; background: #04070e; border-radius: 10px; box-shadow: 0 0 0 1px #26334d; margin-bottom: 6px; }
 .row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
 button { font: inherit; }
 #turn { display: none; }
@@ -76,7 +77,7 @@ iframe.view { padding: 0; background: #050C17; }
 @media (max-width: 640px) {
   :root { --tab: 40px; } body { padding: 16px 12px 24px; }
   header { display: block; } header svg { width: 140px; margin-bottom: 10px; } h1 { font-size: 21px; } header p { font-size: 15px; }
-  #stage { min-width: 0; max-width: 100%; } #under { align-items: flex-start; gap: 16px; } #panel { width: 104px; height: 104px; }
+  #stage { min-width: 0; max-width: 100%; } #under { align-items: flex-start; gap: 16px; } #panel { width: 104px; height: 104px; } #spots { width: 69px; height: 104px; } #under { flex-wrap: wrap; } #try { flex: 1 1 260px; }
   body.phone-open { --side: calc(100vw - 40px); } #side { width: calc(100vw - 40px); }
   #tab { top: auto; bottom: 24px; transform: none; }
   #turn { display: block; text-align: center; font-size: 14px; margin-top: 4px; } footer { padding-right: 44px; } #under { padding-right: 34px; }
