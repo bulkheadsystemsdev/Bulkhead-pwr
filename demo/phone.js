@@ -65,21 +65,15 @@ function startPhone({ask, battery}) {
     if (!d) return fill(v, head + `<div class="card sub">Waiting for Bulkhead-Pwr…</div>`);
     const b = d.battery || {}, s = d.solar, [ti, to] = inOut(d), h = d.heater?.enabled ? d.heater : null, f = d.fridge?.enabled ? d.fridge : null, al = d.alerts || [];
     const left = [num(b.power, x => (x >= 0 ? "+" : "") + x.toFixed(0) + " W"), b.time_left].filter(Boolean).map(esc).join(" · ");
-    const changed = fill(v, head + (d.simulated ? `<div class="card al">Test mode: these are made-up readings</div>` : "") +
+    fill(v, head + (d.simulated ? `<div class="card al">Test mode: these are made-up readings</div>` : "") +
       `<div class="card"><div class="lab">LEISURE BATTERY</div><div class="big">${num(b.soc, x => (x | 0) + "%") ?? "—"}<small>${num(b.voltage, x => x.toFixed(2) + " V") ?? ""}</small></div>
         <div class="bar"><i style="width:${b.soc || 0}%"></i></div><div class="sub">${left}</div></div>` +
       (al.length ? `<div class="card al"><div class="lab" style="color:inherit">ALERTS</div>${al.map(esc).join("<br>")}</div>` : "") +
       `<div class="two"><div class="card"><div class="lab">SOLAR</div><div class="mid">${num(s?.power, x => (x | 0) + " W") ?? "—"}</div><div class="sub">${num(s?.today_kwh, x => x.toFixed(2) + " kWh today") ?? ""}</div></div>
         <div class="card"><div class="lab">INSIDE</div><div class="mid">${num(ti, x => x.toFixed(1) + "°") ?? "—"}</div><div class="sub">${num(to, x => "Out " + x.toFixed(1) + "°") ?? ""}</div></div></div>` +
-      (h || f ? `<div class="two">` + (h ? `<div class="card"><div class="lab">HEATER</div><div class="mid">${num(h.target, x => (x | 0) + "° set") ?? esc(h.mode_text)}</div><div class="sub${h.active ? " ok" : ""}">${esc(h.phase_text)}</div><button class="act" id="ph-heat">${h.on ? "Turn off" : "Turn on"}</button></div>` : "") +
+      (h || f ? `<div class="two">` + (h ? `<div class="card"><div class="lab">HEATER</div><div class="mid">${num(h.target, x => (x | 0) + "° set") ?? esc(h.mode_text)}</div><div class="sub${h.active ? " ok" : ""}">${esc(h.phase_text)}</div></div>` : "") +
         (f ? `<div class="card"><div class="lab">FRIDGE</div><div class="mid">${[f.fridge, f.dual ? f.freezer : null].filter(x => x != null).map(x => x.toFixed(0) + "°").join(" / ") || "—"}</div><div class="sub">${esc(f.mode_text)}</div></div>` : "") + `</div>` : "") +
       `<p class="sub" style="padding:0 6px">Readings from Bulkhead-Pwr, updated every 2 seconds while linked.</p>`);
-    const btn = $("#ph-heat");
-    if (changed && btn) btn.onclick = async () => {
-      btn.disabled = true;
-      const r = await ask("/api/remote/heater", {method: "POST", headers: {"X-Token": TOKEN, "Content-Type": "application/json"}, body: JSON.stringify({action: "power", value: !h.on})});
-      if (r.ok) refresh(); else btn.disabled = false;
-    };
   }
   function devices() {
     const d = S || {}, b = d.battery || {}, n = (k, v) => `<div><span class="sub">${k}</span><b>${v ?? "—"}</b></div>`;
