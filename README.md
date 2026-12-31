@@ -10,6 +10,8 @@ Its open source parts are listed in [demo/THIRD_PARTY.md](demo/THIRD_PARTY.md).
 screen, place them on a 3D van, and save it all to a Bulkhead-Pwr (version 0.24.0 or later) on the same Wi-Fi, or export it to a file.
 Its open source parts are in [fitout/LICENCES.txt](fitout/LICENCES.txt).
 
+**[Bulkhead Companion, the Android app](https://bulkheadsystemsdev.github.io/Bulkhead-pwr/companion/)**: readings, controls and alerts on your phone.
+
 **[Install or update Bulkhead-Pwr](https://bulkheadsystemsdev.github.io/Bulkhead-pwr/)** (version 0.25.2)
 
 You need:

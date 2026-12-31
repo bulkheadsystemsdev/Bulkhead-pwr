@@ -1,0 +1,11 @@
+# Read by Cloudflare Pages only. GitHub Pages ignores this file.
+# A Pwr's own page loads these from another address, so they must allow it (Cloudflare does by default; this makes sure).
+/fitout/*
+  ! Access-Control-Allow-Origin
+  Access-Control-Allow-Origin: *
+/companion/*
+  ! Access-Control-Allow-Origin
+  Access-Control-Allow-Origin: *
+/companion/bulkhead-companion.apk
+  ! Content-Type
+  Content-Type: application/vnd.android.package-archive
