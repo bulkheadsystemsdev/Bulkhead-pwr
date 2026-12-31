@@ -54,7 +54,8 @@ The code is Bulkhead's own C++, written from or checked against these projects:
 | Mbed TLS | Apache 2.0 (its other choice, GPL, isn't used) |
 | picolibc and newlib (the C library) | BSD and similar |
 | GCC's runtime libraries | GPL-3.0 with the GCC Runtime Library Exception, which allows use in closed products |
-| [micro-ecc](https://github.com/kmackay/micro-ecc) by Kenneth MacKay (licence check) | BSD 2-clause |
+| [micro-ecc](https://github.com/kmackay/micro-ecc) by Kenneth MacKay (licence and update checks) | BSD 2-clause |
+| [noble-ciphers](https://github.com/paulmillr/noble-ciphers) and [noble-hashes](https://github.com/paulmillr/noble-hashes) by Paul Miller (backup passwords, in the setup page) | MIT |
 | [esp-sr](https://github.com/espressif/esp-sr) and its WakeNet9 "Jarvis" and MultiNet7 models (voice). Changed: the Flite text-to-sounds step is taken out, `dl_needed.cpp` is added | Espressif MIT: allowed **on Espressif chips only** |
 | CMU Pronouncing Dictionary (in the speech file), rewritten in the letters MultiNet7 uses | BSD-style |
 

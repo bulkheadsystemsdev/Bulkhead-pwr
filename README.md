@@ -10,20 +10,20 @@ Its open source parts are listed in [demo/THIRD_PARTY.md](demo/THIRD_PARTY.md).
 screen, place them on a 3D van, and save it all to a Bulkhead-Pwr (version 0.24.0 or later) on the same Wi-Fi, or export it to a file.
 Its open source parts are in [fitout/LICENCES.txt](fitout/LICENCES.txt).
 
-**[Install or update Bulkhead-Pwr](https://bulkheadsystemsdev.github.io/Bulkhead-pwr/)** (version 0.20.1)
+**[Install or update Bulkhead-Pwr](https://bulkheadsystemsdev.github.io/Bulkhead-pwr/)** (version 0.25.2)
 
 You need:
 
 - Chrome or Edge on a computer (Windows, Mac or Linux). Phones and tablets can't do this.
 - The screen, and a USB cable that carries data.
-- A licence for your screen. The page shows your screen's hardware ID when you connect it. Send that ID to whoever
+- A licence for your screen: a full one, or a demo that gives 48 hours of use. Without one, it only shows its Activate screen. The page shows your screen's hardware ID when you connect it. Send that ID to whoever
   sold you Bulkhead-Pwr, and they'll send back a licence.
 
 Everything happens on your own computer: the page doesn't send your hardware ID or licence anywhere.
 
 | Screen | Board | |
 |---|---|---|
-| 7 inch, 1024 x 600 | JC1060F570C | Tried on a real screen |
+| 7 inch, 1024 x 600 | JC1060F570C | Tried on a real screen, version 0.25.2 |
 | 5 inch, 800 x 480 | JC8048F550 | Not tried on a real screen yet |
 | 4.3 inch, 800 x 480 | JC8048F543 | Not tried on a real screen yet |
 
