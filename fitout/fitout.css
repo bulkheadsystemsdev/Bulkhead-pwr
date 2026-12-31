@@ -162,3 +162,8 @@ body[data-mode=live] #stage{flex:1;height:auto}.snav{display:none}.spick{display
 @media(prefers-reduced-motion:reduce){.val,.meter i,.sw i{transition:none}}
 .sc :is(.two,.three){align-items:start}
 #lv-r>.lb.link{background:var(--pn);border:1px solid var(--bd);padding:0 14px}
+#tabs button{flex:1 1 auto;font-size:13.5px}#tabs i{margin-left:4px}
+.tiles{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+@media(min-width:861px) and (max-width:1180px){#brand h1{display:none}#modes button{padding:0 9px}#name{min-width:110px;flex:0 1 160px}.tile{font-size:13px;white-space:normal;line-height:1.2}}
+
+.clear{width:100%;height:30px;margin:0;accent-color:var(--sand);cursor:pointer;display:block}#panel>.f:first-child{margin-top:12px}
