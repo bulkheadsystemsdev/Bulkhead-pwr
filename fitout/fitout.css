@@ -179,3 +179,18 @@ body[data-mode=live] #stage{flex:1;height:auto}.snav{display:none}.spick{display
 /* five tabs and the design buttons on one row */
 @media(min-width:861px) and (max-width:1420px){#brand h1{display:none}#modes button{padding:0 9px}#name{min-width:90px;flex:0 1 150px}#read i{display:none}#top nav button{padding:0 10px}body[data-mode=design] #conn{display:none}}
 @media(min-width:861px) and (max-width:1000px){#top{flex-wrap:wrap}}
+
+/* ---- no Pwr connected: Demo along the top; and the version, bottom right ---- */
+#demo{display:flex;align-items:center;justify-content:center;gap:4px 12px;flex:none;background:var(--sand);color:var(--navy);padding:4px 14px;font-size:14px;line-height:1.35;text-align:center}#demo[hidden]{display:none}#demo b{letter-spacing:.14em;text-transform:uppercase}
+#ver{flex:none;text-align:right;font-size:12px;line-height:20px;padding:0 12px;background:var(--deep);color:var(--haze);font-variant-numeric:tabular-nums}.wall :is(#demo,#ver){display:none}
+#demo i{font-style:normal}@media(max-width:620px){#demo i{display:none}}
+/* the website's banner: from bulkhead-website/banner/banner-full-addresses.html (its bar is in banner.htmlpart) */
+#bs-bar{box-sizing:border-box;display:flex;align-items:center;gap:4px 20px;height:44px;margin:0;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px));background:#0A1630;border-bottom:1px solid #30466F;color:#F5F1E6;font:600 15px/1 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color-scheme:dark}
+#bs-bar a{display:flex;align-items:center;gap:9px;height:43px;padding:0 4px;color:#F5F1E6;text-decoration:none;white-space:nowrap}
+#bs-bar a:hover{color:#E9CF94}
+#bs-bar a:focus-visible{outline:2px solid #F5F1E6;outline-offset:-3px;border-radius:6px}
+#bs-bar svg{display:block;width:19px;height:25px;margin:0;flex:none}
+#bs-bar .bs-home{margin-right:auto}
+#bs-bar [aria-current]{color:#E9CF94}
+#bs-bar[hidden],.wall #bs-bar{display:none}
+#bs-bar{order:0;width:auto;flex:none}
