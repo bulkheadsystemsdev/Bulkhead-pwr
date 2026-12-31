@@ -3,16 +3,16 @@
 The touchscreen version of the Bulkhead system. It shows and controls van power equipment, with some control of the
 fridge and lights, and limited phone connectivity.
 
-**[Try the online demo](https://bulkheadsystemsdev.github.io/Bulkhead-pwr/demo/)**: the screen, the phone app and example lights in your browser.
+**[Try the online demo](https://bulkheadsystems.co.uk/demo/)**: the screen, the phone app and example lights in your browser.
 Its open source parts are listed in [demo/THIRD_PARTY.md](demo/THIRD_PARTY.md).
 
-**[Open Bulkhead Fitout](https://bulkheadsystemsdev.github.io/Bulkhead-pwr/fitout/)**: set up your devices, lights and sensors on a bigger
+**[Open Bulkhead Fitout](https://bulkheadsystems.co.uk/fitout/)**: set up your devices, lights and sensors on a bigger
 screen, place them on a 3D van, and save it all to a Bulkhead-Pwr (version 0.24.0 or later) on the same Wi-Fi, or export it to a file.
 Its open source parts are in [fitout/LICENCES.txt](fitout/LICENCES.txt).
 
-**[Bulkhead Companion, the Android app](https://bulkheadsystemsdev.github.io/Bulkhead-pwr/companion/)**: readings, controls and alerts on your phone.
+**[Bulkhead Companion, the Android app](https://bulkheadsystems.co.uk/companion/)**: readings, controls and alerts on your phone.
 
-**[Install or update Bulkhead-Pwr](https://bulkheadsystemsdev.github.io/Bulkhead-pwr/)** (version 0.25.2)
+**[Install or update Bulkhead-Pwr](https://bulkheadsystems.co.uk/)** (version 0.25.2)
 
 You need:
 
