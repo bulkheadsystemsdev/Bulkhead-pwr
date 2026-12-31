@@ -12,7 +12,7 @@ Its open source parts are in [fitout/LICENCES.txt](fitout/LICENCES.txt).
 
 **[Bulkhead Companion, the Android app](https://bulkheadsystems.co.uk/companion/)**: readings, controls and alerts on your phone.
 
-**[Install or update Bulkhead-Pwr](https://bulkheadsystems.co.uk/)** (version 0.25.2)
+**[Install or update Bulkhead-Pwr](https://bulkheadsystems.co.uk/flasher/)** (version 0.25.2)
 
 You need:
 
