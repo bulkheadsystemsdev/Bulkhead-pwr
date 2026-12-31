@@ -63,7 +63,7 @@ input[type=checkbox]{width:19px;height:19px;accent-color:var(--sand);margin:0;fl
 .box{border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:12px;display:grid;gap:8px}
 .parts{display:grid;gap:8px}.part{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}.part>input[type=text]{flex:1;min-width:120px}
 .num{background:var(--lift);min-width:42px;padding:0 8px}.mini{display:flex;align-items:center;gap:7px;font-size:13px;color:var(--haze)}.mini input[type=number]{width:78px;min-height:36px}
-#stage{position:relative;flex:1;min-width:0;overflow:hidden;background:radial-gradient(ellipse at 50% 55%,#1B3462 0,#122548 60%,#0E1D3A 100%)}
+#stage{position:relative;flex:1;min-width:0;overflow:hidden;background:linear-gradient(rgba(96,116,152,0) 40%,rgba(96,116,152,.5) 100%),radial-gradient(120% 95% at 50% 42%,#213C70 0,#152B54 52%,#10203F 100%)}
 canvas{display:block;touch-action:none;outline-offset:-3px}
 #tags{position:absolute;inset:0;pointer-events:none;overflow:hidden}
 .tag{position:absolute;left:0;top:0;font-size:12px;font-weight:600;white-space:nowrap;background:rgba(12,26,52,.88);padding:2px 8px;border-radius:5px}
