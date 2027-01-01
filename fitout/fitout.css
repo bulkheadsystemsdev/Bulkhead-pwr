@@ -205,3 +205,9 @@ body[data-mode=live] #stage{flex:1;height:auto}.snav{display:none}.spick{display
 .app #bs-bar,.app #ver{display:none}
 /* there, Live View and Screen View are the app's own tabs, without Fitout's menus */
 .solo #top,.tabs :is(#mode-live,#mode-screen){display:none}
+/* Live View's Home on a phone: the van has the page, with its readings in one thin row, or a narrow column when the phone is on its side */
+#lv[data-lay=bottom] #lv-r{display:flex;gap:7px;top:auto;bottom:60px;left:8px;right:8px;overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain}#lv[data-lay=bottom] .tile{flex:1 0 auto;min-width:88px}
+#lv[data-lay=right] #lv-r{display:flex;flex-direction:column;left:auto;right:8px;top:56px;bottom:60px;width:124px!important;gap:6px}#lv[data-lay=right] .tile{flex:none;width:100%}#lv[data-lay=right] #lv-rp{left:8px;right:140px;width:auto;transform:none}
+#lv:is([data-lay=bottom],[data-lay=right]) .tile{min-height:0;padding:8px 11px 13px;border-radius:12px;position:relative}#lv:is([data-lay=bottom],[data-lay=right]) .tile :is(h2,p){white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#lv:is([data-lay=bottom],[data-lay=right]) .tile h2{font-size:12px}#lv:is([data-lay=bottom],[data-lay=right]) .tile p{margin:1px 0}#lv:is([data-lay=bottom],[data-lay=right]) .mid{font-size:18px;line-height:1.2}#lv:is([data-lay=bottom],[data-lay=right]) .sub{font-size:12px;min-height:1.45em}
+#lv .tile>.meter{position:absolute;left:11px;right:11px;bottom:6px;height:3px;margin:0}
+#lv[data-lay=bottom] #lv-rp{bottom:152px}.wall #lv[data-lay=bottom] #lv-r,.wall #lv[data-lay=right] #lv-r{bottom:20px}.wall #lv[data-lay=bottom] #lv-leave{bottom:112px}.wall #lv[data-lay=right] #lv-leave{right:144px}
