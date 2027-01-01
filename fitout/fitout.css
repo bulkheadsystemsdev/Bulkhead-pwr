@@ -89,7 +89,7 @@ dialog::backdrop{background:rgba(6,13,28,.66)}
 .step{color:var(--sand)}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th{font-size:13px;color:var(--haze);font-weight:400}td,th{padding:6px 0;text-align:right;border-bottom:1px solid var(--line)}td:first-child{text-align:left}
 .ghost{position:fixed;left:0;top:0;z-index:20;background:var(--sand);color:var(--navy);font-weight:600;font-size:13px;padding:5px 11px;border-radius:7px;pointer-events:none}
 @media(max-width:1180px){#side{width:336px}#name{width:130px}}
-@media(max-width:860px){
+@media(max-width:700px),(max-width:860px) and (max-aspect-ratio:4/5){
 #top{flex-wrap:wrap;padding:8px 12px}#name{flex:1;width:auto}nav{margin:0;width:100%;overflow-x:auto;scrollbar-width:none}nav{gap:4px}nav i{display:none}#insp.quiet{display:none}#conn{order:3;width:100%;margin:-6px 0;font-size:13px}nav{order:4}nav button{flex:1 0 auto;padding:0 8px}nav .main{padding:0 11px}h1{font-size:16px}#brand svg{height:28px}
 main{flex-direction:column-reverse}#side{width:auto;flex:1}#stage{flex:none;height:44vh;height:44svh}
 #views button{padding:0 11px}#foot{justify-content:flex-start}#zoom{display:none!important}.has-sel #show{right:12px}.has-sel #foot{right:12px}#show{right:12px;top:10px}#todo{left:12px;top:10px}
@@ -152,19 +152,23 @@ body[data-mode=live] #tags .tag{transition:opacity .25s}.tag.two{display:block;l
 #lv-leave{display:none}
 .wall #top,.wall #lv-bar,.wall #lv-top .lb{display:none!important}.wall #lv-leave{display:block;position:absolute;right:18px;bottom:18px;background:var(--pn);border:1px solid var(--bd)}.wall.still{cursor:none}.wall.still #lv-leave{opacity:0;pointer-events:none}.wall #lv-l,.wall #lv-r{bottom:20px}#lv-leave{transition:opacity .4s}
 @media(max-width:1180px){#lv-l,#lv-r{width:280px}.ring{width:116px}.ring b{font-size:28px}.sumup{gap:12px}#lv-top .lname{display:none}}
-@media(max-width:860px){
+@media(max-width:700px),(max-width:860px) and (max-aspect-ratio:4/5){
 #modes{order:2;width:100%}#modes button{flex:1;padding:0 4px;min-height:38px}#top nav{order:5}body:not([data-mode=design]) #top nav{width:auto;margin-left:auto;order:1}
 body[data-mode=live] #stage{flex:1;height:auto}.snav{display:none}.spick{display:block;margin-bottom:16px}.smain{padding:16px 14px 50px}.smain h2{display:none}.sc{padding:14px}.li{flex-wrap:wrap}
+}
+@media(max-width:860px){
 #lv-top{height:auto;min-height:52px;flex-wrap:wrap;padding:6px 10px;gap:4px 6px}.sumup{order:9;width:100%;margin:0!important;font-size:13px;justify-content:space-between}.time{margin-left:auto;font-size:17px}#lv-top .lb{min-height:36px;padding:0 10px;font-size:13px}
 #lv-l,#lv-r{left:10px;right:10px;width:auto!important;top:46%;bottom:58px}#lv-bar{height:54px;justify-content:flex-start;background:var(--bg)}#lv-opt{right:10px}#lv-rp{bottom:62px}
 }
-@media(max-height:620px) and (min-width:861px){.lc{padding:10px 13px}.ring{width:104px}.big{font-size:28px}}
+/* a phone on its side: the readings sit beside the van, not under it */
+@media(max-width:860px) and (min-aspect-ratio:3/2){#lv-l,#lv-r{left:52%;top:56px}.sumup{order:0;width:auto;margin-left:auto!important}.time{margin-left:0}}
+@media(max-height:620px) and (min-width:861px),(max-height:620px) and (min-width:701px) and (min-aspect-ratio:4/5){.lc{padding:10px 13px}.ring{width:104px}.big{font-size:28px}}
 @media(prefers-reduced-motion:reduce){.val,.meter i,.sw i{transition:none}}
 .sc :is(.two,.three){align-items:start}
 #lv-r>.lb.link{background:var(--pn);border:1px solid var(--bd);padding:0 14px}
 #tabs button{flex:1 1 auto;font-size:13.5px}#tabs i{margin-left:4px}
 .tiles{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
-@media(min-width:861px) and (max-width:1180px){#brand h1{display:none}#modes button{padding:0 9px}#name{min-width:110px;flex:0 1 160px}.tile{font-size:13px;white-space:normal;line-height:1.2}}
+@media(min-width:861px) and (max-width:1180px),(min-width:701px) and (min-aspect-ratio:4/5) and (max-width:1180px){#brand h1{display:none}#modes button{padding:0 9px}#name{min-width:110px;flex:0 1 160px}.tile{font-size:13px;white-space:normal;line-height:1.2}}
 
 .clear{width:100%;height:30px;margin:0;accent-color:var(--sand);cursor:pointer;display:block}#panel>.f:first-child{margin-top:12px}
 
@@ -175,10 +179,10 @@ body[data-mode=live] #stage{flex:1;height:auto}.snav{display:none}.spick{display
 .srframe{position:relative;box-sizing:content-box;width:min(calc(100cqw - 28px),calc((100cqh - 28px)*var(--w)/var(--h)),calc(var(--w)*1.5px));aspect-ratio:var(--w)/var(--h);border:12px solid #05080f;border-radius:16px;background:#05080f;box-shadow:0 14px 44px rgba(4,10,24,.5)}
 .srframe canvas{width:100%;height:100%;border-radius:3px}.srframe:fullscreen{border:0;border-radius:0;display:grid;place-items:center;width:100%;height:100%;aspect-ratio:auto}.srframe:fullscreen canvas{width:min(100vw,calc(100vh*var(--w)/var(--h)));height:auto}
 .srwait{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:16px;text-align:center;background:rgba(9,19,39,.9)}.srwait[hidden]{display:none}.srwait p{margin:0;max-width:44ch}.srwait progress{width:min(280px,70%);accent-color:var(--sand)}.srfoot{margin:0}.srfoot:empty{display:none}
-@media(max-width:860px){#screen{padding:12px 10px}.srbox{flex:none;container-type:inline-size;min-height:0}.srframe{width:calc(100cqw - 16px);border-width:7px;border-radius:11px}}
+@media(max-width:700px),(max-width:860px) and (max-aspect-ratio:4/5){#screen{padding:12px 10px}.srbox{flex:none;container-type:inline-size;min-height:0}.srframe{width:calc(100cqw - 16px);border-width:7px;border-radius:11px}}
 /* five tabs and the design buttons on one row */
-@media(min-width:861px) and (max-width:1420px){#brand h1{display:none}#modes button{padding:0 9px}#name{min-width:90px;flex:0 1 150px}#read i{display:none}#top nav button{padding:0 10px}body[data-mode=design] #conn{display:none}}
-@media(min-width:861px) and (max-width:1000px){#top{flex-wrap:wrap}}
+@media(min-width:861px) and (max-width:1420px),(min-width:701px) and (min-aspect-ratio:4/5) and (max-width:1420px){#brand h1{display:none}#modes button{padding:0 9px}#name{min-width:90px;flex:0 1 150px}#read i{display:none}#top nav button{padding:0 10px}body[data-mode=design] #conn{display:none}}
+@media(min-width:861px) and (max-width:1000px),(min-width:701px) and (min-aspect-ratio:4/5) and (max-width:1000px){#top{flex-wrap:wrap}}
 
 /* ---- no Pwr connected: Demo along the top; and the version, bottom right ---- */
 #demo{display:flex;align-items:center;justify-content:center;gap:4px 12px;flex:none;background:var(--sand);color:var(--navy);padding:4px 14px;font-size:14px;line-height:1.35;text-align:center}#demo[hidden]{display:none}#demo b{letter-spacing:.14em;text-transform:uppercase}
@@ -194,3 +198,8 @@ body[data-mode=live] #stage{flex:1;height:auto}.snav{display:none}.spick{display
 #bs-bar [aria-current]{color:#E9CF94}
 #bs-bar[hidden],.wall #bs-bar{display:none}
 #bs-bar{order:0;width:auto;flex:none}
+
+/* between a phone and a small laptop, such as an unfolded phone: the list beside the van, and the chosen thing along the bottom */
+@media(min-width:701px) and (max-width:900px) and (min-aspect-ratio:4/5){#side{width:312px}#tabs{padding:0 6px}#tabs button{font-size:13px}#insp{left:10px;right:10px;top:auto;bottom:10px;width:auto;max-height:46%}.has-sel #show{right:16px}.has-sel #foot{right:12px}#zoom{display:none!important}#foot{justify-content:flex-start}#hint{top:auto;bottom:70px}#top{padding:8px 12px}}
+/* inside the Companion app: its own buttons are round the page, so the website's bar isn't needed */
+.app #bs-bar,.app #ver{display:none}
