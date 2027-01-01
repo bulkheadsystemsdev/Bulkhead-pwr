@@ -203,3 +203,5 @@ body[data-mode=live] #stage{flex:1;height:auto}.snav{display:none}.spick{display
 @media(min-width:701px) and (max-width:900px) and (min-aspect-ratio:4/5){#side{width:312px}#tabs{padding:0 6px}#tabs button{font-size:13px}#insp{left:10px;right:10px;top:auto;bottom:10px;width:auto;max-height:46%}.has-sel #show{right:16px}.has-sel #foot{right:12px}#zoom{display:none!important}#foot{justify-content:flex-start}#hint{top:auto;bottom:70px}#top{padding:8px 12px}}
 /* inside the Companion app: its own buttons are round the page, so the website's bar isn't needed */
 .app #bs-bar,.app #ver{display:none}
+/* there, Live View and Screen View are the app's own tabs, without Fitout's menus */
+.solo #top,.tabs :is(#mode-live,#mode-screen){display:none}
