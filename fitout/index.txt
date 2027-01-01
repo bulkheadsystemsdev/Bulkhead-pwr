@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bulkhead Fitout</title>
+<meta name="description" content="Plan your campervan's power, lights and sensors on a 3D van, and save it to a Bulkhead-Pwr.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0C1A34">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fitout.css?v=0364ea023f">
+</head>
+<body>
+<nav id="bs-bar" hidden aria-label="Bulkhead Systems website"><a class="bs-home" href="https://bulkheadsystems.co.uk/"><svg viewBox="45 41 90 100" aria-hidden="true"><g transform="translate(30,30)" fill="#E9CF94"><rect x="31" y="92" width="16" height="18" rx="4"/><rect x="73" y="92" width="16" height="18" rx="4"/><path fill-rule="evenodd" d="M48 12H72A22 22 0 0 1 94 34V82A16 16 0 0 1 78 98H42A16 16 0 0 1 26 82V34A22 22 0 0 1 48 12ZM48 21H72A13 13 0 0 1 85 34V82A7 7 0 0 1 78 89H42A7 7 0 0 1 35 82V34A13 13 0 0 1 48 21Z"/><rect x="16" y="36" width="10" height="14" rx="3"/><rect x="94" y="36" width="10" height="14" rx="3"/><circle cx="60" cy="42" r="12"/><rect x="44" y="66" width="32" height="8" rx="4"/></g></svg>Bulkhead Systems</a><a href="https://bulkheadsystems.co.uk/">Home</a><a href="https://bulkheadsystems.co.uk/about/">About</a></nav>
+<div id="demo" hidden><b>Demo</b><span>No Pwr connected<i>. Have a look round, or plan your van.</i></span></div>
+<header id="top">
+<div id="brand"><svg viewBox="50 36 80 104" aria-hidden="true"><g transform="translate(30,30) scale(1)" fill="#E9CF94"><rect x="31" y="92" width="16" height="18" rx="4"></rect><rect x="73" y="92" width="16" height="18" rx="4"></rect><path fill-rule="evenodd" d="M48 12 H72 A22 22 0 0 1 94 34 V82 A16 16 0 0 1 78 98 H42 A16 16 0 0 1 26 82 V34 A22 22 0 0 1 48 12 Z M48 21 H72 A13 13 0 0 1 85 34 V82 A7 7 0 0 1 78 89 H42 A7 7 0 0 1 35 82 V34 A13 13 0 0 1 48 21 Z"></path><rect x="25" y="39" width="2" height="8"></rect><rect x="93" y="39" width="2" height="8"></rect><rect x="16" y="36" width="10" height="14" rx="3"></rect><rect x="94" y="36" width="10" height="14" rx="3"></rect><circle cx="60" cy="42" r="12"></circle><rect x="44" y="66" width="32" height="8" rx="4"></rect></g></svg><h1>Bulkhead <span>Fitout</span></h1></div>
+<div id="modes" role="tablist" aria-label="Part of Fitout"></div>
+<input id="name" type="text" maxlength="40" aria-label="Name of this design" autocomplete="off" spellcheck="false">
+<div id="ur"><button type="button" id="undo" title="Undo" aria-label="Undo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7 4 12l5 5M4 12h10a6 6 0 0 1 6 6"/></svg></button><button type="button" id="redo" title="Redo" aria-label="Redo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 7 5 5-5 5M20 12H10a6 6 0 0 0-6 6"/></svg></button></div>
+<span id="conn" hidden></span>
+<nav><button type="button" id="connect" class="plain">Connect</button><button type="button" id="read" class="plain" title="Load what's on the Pwr" hidden>Load<i> from Pwr</i></button><button type="button" id="new" class="plain">New</button><button type="button" id="open" class="plain">Open</button><button type="button" id="export" class="line">Export</button><button type="button" id="save" class="main">Save to Pwr</button></nav>
+<input id="file" type="file" accept=".json,application/json" hidden aria-label="Open a Fitout file">
+</header>
+<main>
+<section id="side" aria-label="Design"><div id="tabs" role="tablist"></div><div id="panel"></div></section>
+<section id="stage" aria-label="The van">
+<canvas id="c" tabindex="0" aria-label="3D model of the van. Drag a device to move it, drag anywhere else to turn the van. Arrow keys move the chosen device, or turn the van."></canvas>
+<svg id="leads" aria-hidden="true"></svg><div id="tags" aria-hidden="true"></div>
+<button type="button" id="todo" hidden></button>
+<details id="show"><summary>Show</summary><div id="layers"></div></details>
+<div id="hint"><p>Add your devices, then drag each one to where it is in the van. Drag anywhere else to turn the van, and scroll to zoom.</p><button type="button" id="example" class="line">Start with an example</button></div>
+<p id="nogl" hidden></p>
+<div id="foot"><div id="views" role="group" aria-label="View"></div><div id="zoom"><button type="button" id="zout" aria-label="Zoom out">&minus;</button><button type="button" id="zin" aria-label="Zoom in">+</button></div></div>
+<div id="lv" hidden></div>
+<aside id="insp" hidden aria-label="The chosen thing"></aside>
+</section>
+<section id="pages" hidden></section>
+<section id="screen" hidden aria-label="The Pwr's screen"></section>
+</main>
+<footer id="ver">Fitout 1.6.1, 1 January 2027</footer>
+<div id="say" role="status"></div>
+<dialog id="dlg"></dialog>
+<script src="fitout.js?v=0364ea023f"></script>
+</body>
+</html>
